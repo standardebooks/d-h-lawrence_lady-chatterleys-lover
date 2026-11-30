@@ -90,8 +90,8 @@
 		<dc:contributor id="transcriber-2">Mary Meehan</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Meehan, Mary</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">Bob R. Kenyon</dc:contributor>
-		<meta property="file-as" refines="#producer-1">Kenyon, Bob R.</meta>
+		<dc:contributor id="producer-1">Bob Kenyon</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Kenyon, Bob</meta>
 		<link href="https://www.bobrk.com/" refines="#producer-1" rel="schema:url"/>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
